@@ -5,6 +5,10 @@ public class Main{
         Scanner sc = new Scanner(System.in);
         var card = new RateCard(0.10, 50.0);
         var lot = new ParkingLot(card);
+        
+        System.out.println("==============================");
+        System.out.println("     SMART PARKING SYSTEM     ");
+        System.out.println("==============================");
 
         boolean go = true;
         while(go){
